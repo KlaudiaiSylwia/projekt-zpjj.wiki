@@ -1,1 +1,1 @@
-Welcome to the projekt-zpjj wiki!
+Projekt zaliczeniowy zpjj.
